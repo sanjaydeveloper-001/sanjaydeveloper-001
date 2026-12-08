@@ -148,673 +148,679 @@
 <circle id="d130" cx="706" cy="48" r="3" fill="#39d353" opacity="1"/>
 <circle id="d131" cx="706" cy="62" r="3" fill="#39d353" opacity="1"/>
 <circle id="d132" cx="748" cy="20" r="3" fill="#39d353" opacity="1"/>
+<circle id="d133" cx="748" cy="48" r="3" fill="#39d353" opacity="1"/>
   </g>
 
   <!-- Make dots disappear as Pac-Man reaches them -->
   <g>
     
   <animate xlink:href="#d0" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
+    dur="29.48s" repeatCount="indefinite"
     keyTimes="0;0.000000;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d1" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.007576;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.007519;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d2" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.015152;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.015038;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d3" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.022727;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.022556;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d4" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.030303;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.030075;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d5" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.037879;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.037594;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d6" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.045455;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.045113;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d7" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.053030;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.052632;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d8" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.060606;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.060150;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d9" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.068182;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.067669;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d10" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.075758;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.075188;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d11" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.083333;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.082707;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d12" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.090909;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.090226;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d13" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.098485;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.097744;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d14" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.106061;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.105263;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d15" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.113636;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.112782;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d16" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.121212;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.120301;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d17" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.128788;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.127820;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d18" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.136364;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.135338;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d19" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.143939;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.142857;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d20" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.151515;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.150376;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d21" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.159091;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.157895;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d22" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.166667;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.165414;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d23" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.174242;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.172932;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d24" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.181818;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.180451;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d25" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.189394;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.187970;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d26" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.196970;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.195489;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d27" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.204545;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.203008;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d28" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.212121;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.210526;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d29" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.219697;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.218045;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d30" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.227273;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.225564;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d31" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.234848;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.233083;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d32" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.242424;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.240602;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d33" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.250000;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.248120;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d34" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.257576;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.255639;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d35" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.265152;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.263158;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d36" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.272727;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.270677;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d37" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.280303;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.278195;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d38" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.287879;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.285714;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d39" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.295455;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.293233;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d40" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.303030;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.300752;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d41" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.310606;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.308271;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d42" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.318182;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.315789;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d43" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.325758;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.323308;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d44" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.333333;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.330827;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d45" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.340909;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.338346;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d46" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.348485;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.345865;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d47" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.356061;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.353383;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d48" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.363636;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.360902;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d49" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.371212;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.368421;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d50" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.378788;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.375940;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d51" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.386364;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.383459;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d52" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.393939;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.390977;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d53" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.401515;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.398496;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d54" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.409091;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.406015;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d55" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.416667;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.413534;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d56" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.424242;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.421053;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d57" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.431818;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.428571;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d58" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.439394;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.436090;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d59" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.446970;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.443609;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d60" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.454545;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.451128;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d61" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.462121;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.458647;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d62" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.469697;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.466165;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d63" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.477273;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.473684;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d64" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.484848;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.481203;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d65" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.492424;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.488722;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d66" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.500000;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.496241;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d67" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.507576;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.503759;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d68" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.515152;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.511278;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d69" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.522727;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.518797;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d70" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.530303;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.526316;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d71" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.537879;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.533835;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d72" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.545455;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.541353;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d73" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.553030;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.548872;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d74" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.560606;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.556391;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d75" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.568182;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.563910;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d76" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.575758;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.571429;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d77" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.583333;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.578947;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d78" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.590909;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.586466;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d79" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.598485;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.593985;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d80" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.606061;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.601504;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d81" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.613636;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.609023;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d82" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.621212;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.616541;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d83" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.628788;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.624060;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d84" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.636364;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.631579;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d85" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.643939;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.639098;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d86" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.651515;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.646617;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d87" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.659091;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.654135;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d88" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.666667;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.661654;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d89" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.674242;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.669173;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d90" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.681818;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.676692;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d91" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.689394;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.684211;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d92" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.696970;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.691729;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d93" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.704545;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.699248;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d94" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.712121;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.706767;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d95" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.719697;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.714286;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d96" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.727273;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.721805;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d97" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.734848;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.729323;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d98" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.742424;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.736842;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d99" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.750000;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.744361;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d100" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.757576;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.751880;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d101" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.765152;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.759398;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d102" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.772727;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.766917;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d103" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.780303;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.774436;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d104" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.787879;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.781955;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d105" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.795455;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.789474;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d106" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.803030;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.796992;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d107" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.810606;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.804511;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d108" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.818182;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.812030;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d109" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.825758;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.819549;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d110" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.833333;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.827068;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d111" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.840909;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.834586;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d112" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.848485;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.842105;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d113" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.856061;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.849624;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d114" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.863636;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.857143;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d115" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.871212;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.864662;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d116" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.878788;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.872180;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d117" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.886364;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.879699;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d118" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.893939;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.887218;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d119" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.901515;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.894737;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d120" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.909091;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.902256;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d121" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.916667;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.909774;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d122" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.924242;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.917293;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d123" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.931818;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.924812;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d124" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.939394;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.932331;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d125" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.946970;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.939850;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d126" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.954545;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.947368;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d127" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.962121;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.954887;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d128" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.969697;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.962406;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d129" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.977273;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.969925;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d130" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.984848;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.977444;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d131" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
-    keyTimes="0;0.992424;1"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.984962;1"
     values="1;0;0" fill="freeze" />
 
   <animate xlink:href="#d132" attributeName="opacity"
-    dur="29.26s" repeatCount="indefinite"
+    dur="29.48s" repeatCount="indefinite"
+    keyTimes="0;0.992481;1"
+    values="1;0;0" fill="freeze" />
+
+  <animate xlink:href="#d133" attributeName="opacity"
+    dur="29.48s" repeatCount="indefinite"
     keyTimes="0;1.000000;1"
     values="1;0;0" fill="freeze" />
   </g>
@@ -823,15 +829,15 @@
   <g filter="url(#glow)">
     <!-- Body -->
     <circle r="7" fill="#f6d32d">
-      <animateMotion dur="29.26s" repeatCount="indefinite" rotate="auto"
-        path="M 20 20 L 20 34 L 20 48 L 20 62 L 20 76 L 20 104 L 34 20 L 34 48 L 34 62 L 34 76 L 34 90 L 48 34 L 48 48 L 48 76 L 48 90 L 48 104 L 62 34 L 62 48 L 62 62 L 62 90 L 76 20 L 76 34 L 76 48 L 76 62 L 76 76 L 76 90 L 76 104 L 90 20 L 90 34 L 90 48 L 90 62 L 90 76 L 90 90 L 90 104 L 104 34 L 104 48 L 104 76 L 104 90 L 104 104 L 118 20 L 118 48 L 118 62 L 118 76 L 118 104 L 132 20 L 132 34 L 132 48 L 132 62 L 132 76 L 132 90 L 132 104 L 146 48 L 146 62 L 146 76 L 146 90 L 146 104 L 160 76 L 174 20 L 174 104 L 188 20 L 188 34 L 188 62 L 188 76 L 188 90 L 188 104 L 202 20 L 202 34 L 202 48 L 202 62 L 202 104 L 216 20 L 216 34 L 216 48 L 216 62 L 216 76 L 230 20 L 230 34 L 230 48 L 230 62 L 230 76 L 230 90 L 230 104 L 244 20 L 244 34 L 244 48 L 244 62 L 244 76 L 258 20 L 258 34 L 258 48 L 258 62 L 258 104 L 272 48 L 272 62 L 272 90 L 272 104 L 286 34 L 286 48 L 286 104 L 300 20 L 300 62 L 314 20 L 314 48 L 342 90 L 356 20 L 412 34 L 440 76 L 454 48 L 468 34 L 468 48 L 468 62 L 468 76 L 482 20 L 482 34 L 482 48 L 482 62 L 482 104 L 496 48 L 510 34 L 510 62 L 524 20 L 524 62 L 552 20 L 552 76 L 594 76 L 650 104 L 692 34 L 692 48 L 692 76 L 706 34 L 706 48 L 706 62 L 748 20" keyTimes="0.000000;0.007576;0.015152;0.022727;0.030303;0.037879;0.045455;0.053030;0.060606;0.068182;0.075758;0.083333;0.090909;0.098485;0.106061;0.113636;0.121212;0.128788;0.136364;0.143939;0.151515;0.159091;0.166667;0.174242;0.181818;0.189394;0.196970;0.204545;0.212121;0.219697;0.227273;0.234848;0.242424;0.250000;0.257576;0.265152;0.272727;0.280303;0.287879;0.295455;0.303030;0.310606;0.318182;0.325758;0.333333;0.340909;0.348485;0.356061;0.363636;0.371212;0.378788;0.386364;0.393939;0.401515;0.409091;0.416667;0.424242;0.431818;0.439394;0.446970;0.454545;0.462121;0.469697;0.477273;0.484848;0.492424;0.500000;0.507576;0.515152;0.522727;0.530303;0.537879;0.545455;0.553030;0.560606;0.568182;0.575758;0.583333;0.590909;0.598485;0.606061;0.613636;0.621212;0.628788;0.636364;0.643939;0.651515;0.659091;0.666667;0.674242;0.681818;0.689394;0.696970;0.704545;0.712121;0.719697;0.727273;0.734848;0.742424;0.750000;0.757576;0.765152;0.772727;0.780303;0.787879;0.795455;0.803030;0.810606;0.818182;0.825758;0.833333;0.840909;0.848485;0.856061;0.863636;0.871212;0.878788;0.886364;0.893939;0.901515;0.909091;0.916667;0.924242;0.931818;0.939394;0.946970;0.954545;0.962121;0.969697;0.977273;0.984848;0.992424;1.000000" keyPoints="0.025575,0.144928;0.025575,0.246377;0.025575,0.347826;0.025575,0.449275;0.025575,0.550725;0.025575,0.753623;0.043478,0.144928;0.043478,0.347826;0.043478,0.449275;0.043478,0.550725;0.043478,0.652174;0.061381,0.246377;0.061381,0.347826;0.061381,0.550725;0.061381,0.652174;0.061381,0.753623;0.079284,0.246377;0.079284,0.347826;0.079284,0.449275;0.079284,0.652174;0.097187,0.144928;0.097187,0.246377;0.097187,0.347826;0.097187,0.449275;0.097187,0.550725;0.097187,0.652174;0.097187,0.753623;0.115090,0.144928;0.115090,0.246377;0.115090,0.347826;0.115090,0.449275;0.115090,0.550725;0.115090,0.652174;0.115090,0.753623;0.132992,0.246377;0.132992,0.347826;0.132992,0.550725;0.132992,0.652174;0.132992,0.753623;0.150895,0.144928;0.150895,0.347826;0.150895,0.449275;0.150895,0.550725;0.150895,0.753623;0.168798,0.144928;0.168798,0.246377;0.168798,0.347826;0.168798,0.449275;0.168798,0.550725;0.168798,0.652174;0.168798,0.753623;0.186701,0.347826;0.186701,0.449275;0.186701,0.550725;0.186701,0.652174;0.186701,0.753623;0.204604,0.550725;0.222506,0.144928;0.222506,0.753623;0.240409,0.144928;0.240409,0.246377;0.240409,0.449275;0.240409,0.550725;0.240409,0.652174;0.240409,0.753623;0.258312,0.144928;0.258312,0.246377;0.258312,0.347826;0.258312,0.449275;0.258312,0.753623;0.276215,0.144928;0.276215,0.246377;0.276215,0.347826;0.276215,0.449275;0.276215,0.550725;0.294118,0.144928;0.294118,0.246377;0.294118,0.347826;0.294118,0.449275;0.294118,0.550725;0.294118,0.652174;0.294118,0.753623;0.312020,0.144928;0.312020,0.246377;0.312020,0.347826;0.312020,0.449275;0.312020,0.550725;0.329923,0.144928;0.329923,0.246377;0.329923,0.347826;0.329923,0.449275;0.329923,0.753623;0.347826,0.347826;0.347826,0.449275;0.347826,0.652174;0.347826,0.753623;0.365729,0.246377;0.365729,0.347826;0.365729,0.753623;0.383632,0.144928;0.383632,0.449275;0.401535,0.144928;0.401535,0.347826;0.437340,0.652174;0.455243,0.144928;0.526854,0.246377;0.562660,0.550725;0.580563,0.347826;0.598465,0.246377;0.598465,0.347826;0.598465,0.449275;0.598465,0.550725;0.616368,0.144928;0.616368,0.246377;0.616368,0.347826;0.616368,0.449275;0.616368,0.753623;0.634271,0.347826;0.652174,0.246377;0.652174,0.449275;0.670077,0.144928;0.670077,0.449275;0.705882,0.144928;0.705882,0.550725;0.759591,0.550725;0.831202,0.753623;0.884910,0.246377;0.884910,0.347826;0.884910,0.550725;0.902813,0.246377;0.902813,0.347826;0.902813,0.449275;0.956522,0.144928" calcMode="linear" />
+      <animateMotion dur="29.48s" repeatCount="indefinite" rotate="auto"
+        path="M 20 20 L 20 34 L 20 48 L 20 62 L 20 76 L 20 104 L 34 20 L 34 48 L 34 62 L 34 76 L 34 90 L 48 34 L 48 48 L 48 76 L 48 90 L 48 104 L 62 34 L 62 48 L 62 62 L 62 90 L 76 20 L 76 34 L 76 48 L 76 62 L 76 76 L 76 90 L 76 104 L 90 20 L 90 34 L 90 48 L 90 62 L 90 76 L 90 90 L 90 104 L 104 34 L 104 48 L 104 76 L 104 90 L 104 104 L 118 20 L 118 48 L 118 62 L 118 76 L 118 104 L 132 20 L 132 34 L 132 48 L 132 62 L 132 76 L 132 90 L 132 104 L 146 48 L 146 62 L 146 76 L 146 90 L 146 104 L 160 76 L 174 20 L 174 104 L 188 20 L 188 34 L 188 62 L 188 76 L 188 90 L 188 104 L 202 20 L 202 34 L 202 48 L 202 62 L 202 104 L 216 20 L 216 34 L 216 48 L 216 62 L 216 76 L 230 20 L 230 34 L 230 48 L 230 62 L 230 76 L 230 90 L 230 104 L 244 20 L 244 34 L 244 48 L 244 62 L 244 76 L 258 20 L 258 34 L 258 48 L 258 62 L 258 104 L 272 48 L 272 62 L 272 90 L 272 104 L 286 34 L 286 48 L 286 104 L 300 20 L 300 62 L 314 20 L 314 48 L 342 90 L 356 20 L 412 34 L 440 76 L 454 48 L 468 34 L 468 48 L 468 62 L 468 76 L 482 20 L 482 34 L 482 48 L 482 62 L 482 104 L 496 48 L 510 34 L 510 62 L 524 20 L 524 62 L 552 20 L 552 76 L 594 76 L 650 104 L 692 34 L 692 48 L 692 76 L 706 34 L 706 48 L 706 62 L 748 20 L 748 48" keyTimes="0.000000;0.007519;0.015038;0.022556;0.030075;0.037594;0.045113;0.052632;0.060150;0.067669;0.075188;0.082707;0.090226;0.097744;0.105263;0.112782;0.120301;0.127820;0.135338;0.142857;0.150376;0.157895;0.165414;0.172932;0.180451;0.187970;0.195489;0.203008;0.210526;0.218045;0.225564;0.233083;0.240602;0.248120;0.255639;0.263158;0.270677;0.278195;0.285714;0.293233;0.300752;0.308271;0.315789;0.323308;0.330827;0.338346;0.345865;0.353383;0.360902;0.368421;0.375940;0.383459;0.390977;0.398496;0.406015;0.413534;0.421053;0.428571;0.436090;0.443609;0.451128;0.458647;0.466165;0.473684;0.481203;0.488722;0.496241;0.503759;0.511278;0.518797;0.526316;0.533835;0.541353;0.548872;0.556391;0.563910;0.571429;0.578947;0.586466;0.593985;0.601504;0.609023;0.616541;0.624060;0.631579;0.639098;0.646617;0.654135;0.661654;0.669173;0.676692;0.684211;0.691729;0.699248;0.706767;0.714286;0.721805;0.729323;0.736842;0.744361;0.751880;0.759398;0.766917;0.774436;0.781955;0.789474;0.796992;0.804511;0.812030;0.819549;0.827068;0.834586;0.842105;0.849624;0.857143;0.864662;0.872180;0.879699;0.887218;0.894737;0.902256;0.909774;0.917293;0.924812;0.932331;0.939850;0.947368;0.954887;0.962406;0.969925;0.977444;0.984962;0.992481;1.000000" keyPoints="0.025575,0.144928;0.025575,0.246377;0.025575,0.347826;0.025575,0.449275;0.025575,0.550725;0.025575,0.753623;0.043478,0.144928;0.043478,0.347826;0.043478,0.449275;0.043478,0.550725;0.043478,0.652174;0.061381,0.246377;0.061381,0.347826;0.061381,0.550725;0.061381,0.652174;0.061381,0.753623;0.079284,0.246377;0.079284,0.347826;0.079284,0.449275;0.079284,0.652174;0.097187,0.144928;0.097187,0.246377;0.097187,0.347826;0.097187,0.449275;0.097187,0.550725;0.097187,0.652174;0.097187,0.753623;0.115090,0.144928;0.115090,0.246377;0.115090,0.347826;0.115090,0.449275;0.115090,0.550725;0.115090,0.652174;0.115090,0.753623;0.132992,0.246377;0.132992,0.347826;0.132992,0.550725;0.132992,0.652174;0.132992,0.753623;0.150895,0.144928;0.150895,0.347826;0.150895,0.449275;0.150895,0.550725;0.150895,0.753623;0.168798,0.144928;0.168798,0.246377;0.168798,0.347826;0.168798,0.449275;0.168798,0.550725;0.168798,0.652174;0.168798,0.753623;0.186701,0.347826;0.186701,0.449275;0.186701,0.550725;0.186701,0.652174;0.186701,0.753623;0.204604,0.550725;0.222506,0.144928;0.222506,0.753623;0.240409,0.144928;0.240409,0.246377;0.240409,0.449275;0.240409,0.550725;0.240409,0.652174;0.240409,0.753623;0.258312,0.144928;0.258312,0.246377;0.258312,0.347826;0.258312,0.449275;0.258312,0.753623;0.276215,0.144928;0.276215,0.246377;0.276215,0.347826;0.276215,0.449275;0.276215,0.550725;0.294118,0.144928;0.294118,0.246377;0.294118,0.347826;0.294118,0.449275;0.294118,0.550725;0.294118,0.652174;0.294118,0.753623;0.312020,0.144928;0.312020,0.246377;0.312020,0.347826;0.312020,0.449275;0.312020,0.550725;0.329923,0.144928;0.329923,0.246377;0.329923,0.347826;0.329923,0.449275;0.329923,0.753623;0.347826,0.347826;0.347826,0.449275;0.347826,0.652174;0.347826,0.753623;0.365729,0.246377;0.365729,0.347826;0.365729,0.753623;0.383632,0.144928;0.383632,0.449275;0.401535,0.144928;0.401535,0.347826;0.437340,0.652174;0.455243,0.144928;0.526854,0.246377;0.562660,0.550725;0.580563,0.347826;0.598465,0.246377;0.598465,0.347826;0.598465,0.449275;0.598465,0.550725;0.616368,0.144928;0.616368,0.246377;0.616368,0.347826;0.616368,0.449275;0.616368,0.753623;0.634271,0.347826;0.652174,0.246377;0.652174,0.449275;0.670077,0.144928;0.670077,0.449275;0.705882,0.144928;0.705882,0.550725;0.759591,0.550725;0.831202,0.753623;0.884910,0.246377;0.884910,0.347826;0.884910,0.550725;0.902813,0.246377;0.902813,0.347826;0.902813,0.449275;0.956522,0.144928;0.956522,0.347826" calcMode="linear" />
     </circle>
 
     <!-- Mouth wedge (chomp effect) -->
     <path d="M0 0 L7 -3.8500000000000005 A7 7 0 1 1 7 3.8500000000000005 Z" fill="#0d1117">
       <animateTransform attributeName="transform" type="scale" values="1;0.15;1" dur="0.28s" repeatCount="indefinite" />
-      <animateMotion dur="29.26s" repeatCount="indefinite" rotate="auto"
-        path="M 20 20 L 20 34 L 20 48 L 20 62 L 20 76 L 20 104 L 34 20 L 34 48 L 34 62 L 34 76 L 34 90 L 48 34 L 48 48 L 48 76 L 48 90 L 48 104 L 62 34 L 62 48 L 62 62 L 62 90 L 76 20 L 76 34 L 76 48 L 76 62 L 76 76 L 76 90 L 76 104 L 90 20 L 90 34 L 90 48 L 90 62 L 90 76 L 90 90 L 90 104 L 104 34 L 104 48 L 104 76 L 104 90 L 104 104 L 118 20 L 118 48 L 118 62 L 118 76 L 118 104 L 132 20 L 132 34 L 132 48 L 132 62 L 132 76 L 132 90 L 132 104 L 146 48 L 146 62 L 146 76 L 146 90 L 146 104 L 160 76 L 174 20 L 174 104 L 188 20 L 188 34 L 188 62 L 188 76 L 188 90 L 188 104 L 202 20 L 202 34 L 202 48 L 202 62 L 202 104 L 216 20 L 216 34 L 216 48 L 216 62 L 216 76 L 230 20 L 230 34 L 230 48 L 230 62 L 230 76 L 230 90 L 230 104 L 244 20 L 244 34 L 244 48 L 244 62 L 244 76 L 258 20 L 258 34 L 258 48 L 258 62 L 258 104 L 272 48 L 272 62 L 272 90 L 272 104 L 286 34 L 286 48 L 286 104 L 300 20 L 300 62 L 314 20 L 314 48 L 342 90 L 356 20 L 412 34 L 440 76 L 454 48 L 468 34 L 468 48 L 468 62 L 468 76 L 482 20 L 482 34 L 482 48 L 482 62 L 482 104 L 496 48 L 510 34 L 510 62 L 524 20 L 524 62 L 552 20 L 552 76 L 594 76 L 650 104 L 692 34 L 692 48 L 692 76 L 706 34 L 706 48 L 706 62 L 748 20" keyTimes="0.000000;0.007576;0.015152;0.022727;0.030303;0.037879;0.045455;0.053030;0.060606;0.068182;0.075758;0.083333;0.090909;0.098485;0.106061;0.113636;0.121212;0.128788;0.136364;0.143939;0.151515;0.159091;0.166667;0.174242;0.181818;0.189394;0.196970;0.204545;0.212121;0.219697;0.227273;0.234848;0.242424;0.250000;0.257576;0.265152;0.272727;0.280303;0.287879;0.295455;0.303030;0.310606;0.318182;0.325758;0.333333;0.340909;0.348485;0.356061;0.363636;0.371212;0.378788;0.386364;0.393939;0.401515;0.409091;0.416667;0.424242;0.431818;0.439394;0.446970;0.454545;0.462121;0.469697;0.477273;0.484848;0.492424;0.500000;0.507576;0.515152;0.522727;0.530303;0.537879;0.545455;0.553030;0.560606;0.568182;0.575758;0.583333;0.590909;0.598485;0.606061;0.613636;0.621212;0.628788;0.636364;0.643939;0.651515;0.659091;0.666667;0.674242;0.681818;0.689394;0.696970;0.704545;0.712121;0.719697;0.727273;0.734848;0.742424;0.750000;0.757576;0.765152;0.772727;0.780303;0.787879;0.795455;0.803030;0.810606;0.818182;0.825758;0.833333;0.840909;0.848485;0.856061;0.863636;0.871212;0.878788;0.886364;0.893939;0.901515;0.909091;0.916667;0.924242;0.931818;0.939394;0.946970;0.954545;0.962121;0.969697;0.977273;0.984848;0.992424;1.000000" keyPoints="0.025575,0.144928;0.025575,0.246377;0.025575,0.347826;0.025575,0.449275;0.025575,0.550725;0.025575,0.753623;0.043478,0.144928;0.043478,0.347826;0.043478,0.449275;0.043478,0.550725;0.043478,0.652174;0.061381,0.246377;0.061381,0.347826;0.061381,0.550725;0.061381,0.652174;0.061381,0.753623;0.079284,0.246377;0.079284,0.347826;0.079284,0.449275;0.079284,0.652174;0.097187,0.144928;0.097187,0.246377;0.097187,0.347826;0.097187,0.449275;0.097187,0.550725;0.097187,0.652174;0.097187,0.753623;0.115090,0.144928;0.115090,0.246377;0.115090,0.347826;0.115090,0.449275;0.115090,0.550725;0.115090,0.652174;0.115090,0.753623;0.132992,0.246377;0.132992,0.347826;0.132992,0.550725;0.132992,0.652174;0.132992,0.753623;0.150895,0.144928;0.150895,0.347826;0.150895,0.449275;0.150895,0.550725;0.150895,0.753623;0.168798,0.144928;0.168798,0.246377;0.168798,0.347826;0.168798,0.449275;0.168798,0.550725;0.168798,0.652174;0.168798,0.753623;0.186701,0.347826;0.186701,0.449275;0.186701,0.550725;0.186701,0.652174;0.186701,0.753623;0.204604,0.550725;0.222506,0.144928;0.222506,0.753623;0.240409,0.144928;0.240409,0.246377;0.240409,0.449275;0.240409,0.550725;0.240409,0.652174;0.240409,0.753623;0.258312,0.144928;0.258312,0.246377;0.258312,0.347826;0.258312,0.449275;0.258312,0.753623;0.276215,0.144928;0.276215,0.246377;0.276215,0.347826;0.276215,0.449275;0.276215,0.550725;0.294118,0.144928;0.294118,0.246377;0.294118,0.347826;0.294118,0.449275;0.294118,0.550725;0.294118,0.652174;0.294118,0.753623;0.312020,0.144928;0.312020,0.246377;0.312020,0.347826;0.312020,0.449275;0.312020,0.550725;0.329923,0.144928;0.329923,0.246377;0.329923,0.347826;0.329923,0.449275;0.329923,0.753623;0.347826,0.347826;0.347826,0.449275;0.347826,0.652174;0.347826,0.753623;0.365729,0.246377;0.365729,0.347826;0.365729,0.753623;0.383632,0.144928;0.383632,0.449275;0.401535,0.144928;0.401535,0.347826;0.437340,0.652174;0.455243,0.144928;0.526854,0.246377;0.562660,0.550725;0.580563,0.347826;0.598465,0.246377;0.598465,0.347826;0.598465,0.449275;0.598465,0.550725;0.616368,0.144928;0.616368,0.246377;0.616368,0.347826;0.616368,0.449275;0.616368,0.753623;0.634271,0.347826;0.652174,0.246377;0.652174,0.449275;0.670077,0.144928;0.670077,0.449275;0.705882,0.144928;0.705882,0.550725;0.759591,0.550725;0.831202,0.753623;0.884910,0.246377;0.884910,0.347826;0.884910,0.550725;0.902813,0.246377;0.902813,0.347826;0.902813,0.449275;0.956522,0.144928" calcMode="linear" />
+      <animateMotion dur="29.48s" repeatCount="indefinite" rotate="auto"
+        path="M 20 20 L 20 34 L 20 48 L 20 62 L 20 76 L 20 104 L 34 20 L 34 48 L 34 62 L 34 76 L 34 90 L 48 34 L 48 48 L 48 76 L 48 90 L 48 104 L 62 34 L 62 48 L 62 62 L 62 90 L 76 20 L 76 34 L 76 48 L 76 62 L 76 76 L 76 90 L 76 104 L 90 20 L 90 34 L 90 48 L 90 62 L 90 76 L 90 90 L 90 104 L 104 34 L 104 48 L 104 76 L 104 90 L 104 104 L 118 20 L 118 48 L 118 62 L 118 76 L 118 104 L 132 20 L 132 34 L 132 48 L 132 62 L 132 76 L 132 90 L 132 104 L 146 48 L 146 62 L 146 76 L 146 90 L 146 104 L 160 76 L 174 20 L 174 104 L 188 20 L 188 34 L 188 62 L 188 76 L 188 90 L 188 104 L 202 20 L 202 34 L 202 48 L 202 62 L 202 104 L 216 20 L 216 34 L 216 48 L 216 62 L 216 76 L 230 20 L 230 34 L 230 48 L 230 62 L 230 76 L 230 90 L 230 104 L 244 20 L 244 34 L 244 48 L 244 62 L 244 76 L 258 20 L 258 34 L 258 48 L 258 62 L 258 104 L 272 48 L 272 62 L 272 90 L 272 104 L 286 34 L 286 48 L 286 104 L 300 20 L 300 62 L 314 20 L 314 48 L 342 90 L 356 20 L 412 34 L 440 76 L 454 48 L 468 34 L 468 48 L 468 62 L 468 76 L 482 20 L 482 34 L 482 48 L 482 62 L 482 104 L 496 48 L 510 34 L 510 62 L 524 20 L 524 62 L 552 20 L 552 76 L 594 76 L 650 104 L 692 34 L 692 48 L 692 76 L 706 34 L 706 48 L 706 62 L 748 20 L 748 48" keyTimes="0.000000;0.007519;0.015038;0.022556;0.030075;0.037594;0.045113;0.052632;0.060150;0.067669;0.075188;0.082707;0.090226;0.097744;0.105263;0.112782;0.120301;0.127820;0.135338;0.142857;0.150376;0.157895;0.165414;0.172932;0.180451;0.187970;0.195489;0.203008;0.210526;0.218045;0.225564;0.233083;0.240602;0.248120;0.255639;0.263158;0.270677;0.278195;0.285714;0.293233;0.300752;0.308271;0.315789;0.323308;0.330827;0.338346;0.345865;0.353383;0.360902;0.368421;0.375940;0.383459;0.390977;0.398496;0.406015;0.413534;0.421053;0.428571;0.436090;0.443609;0.451128;0.458647;0.466165;0.473684;0.481203;0.488722;0.496241;0.503759;0.511278;0.518797;0.526316;0.533835;0.541353;0.548872;0.556391;0.563910;0.571429;0.578947;0.586466;0.593985;0.601504;0.609023;0.616541;0.624060;0.631579;0.639098;0.646617;0.654135;0.661654;0.669173;0.676692;0.684211;0.691729;0.699248;0.706767;0.714286;0.721805;0.729323;0.736842;0.744361;0.751880;0.759398;0.766917;0.774436;0.781955;0.789474;0.796992;0.804511;0.812030;0.819549;0.827068;0.834586;0.842105;0.849624;0.857143;0.864662;0.872180;0.879699;0.887218;0.894737;0.902256;0.909774;0.917293;0.924812;0.932331;0.939850;0.947368;0.954887;0.962406;0.969925;0.977444;0.984962;0.992481;1.000000" keyPoints="0.025575,0.144928;0.025575,0.246377;0.025575,0.347826;0.025575,0.449275;0.025575,0.550725;0.025575,0.753623;0.043478,0.144928;0.043478,0.347826;0.043478,0.449275;0.043478,0.550725;0.043478,0.652174;0.061381,0.246377;0.061381,0.347826;0.061381,0.550725;0.061381,0.652174;0.061381,0.753623;0.079284,0.246377;0.079284,0.347826;0.079284,0.449275;0.079284,0.652174;0.097187,0.144928;0.097187,0.246377;0.097187,0.347826;0.097187,0.449275;0.097187,0.550725;0.097187,0.652174;0.097187,0.753623;0.115090,0.144928;0.115090,0.246377;0.115090,0.347826;0.115090,0.449275;0.115090,0.550725;0.115090,0.652174;0.115090,0.753623;0.132992,0.246377;0.132992,0.347826;0.132992,0.550725;0.132992,0.652174;0.132992,0.753623;0.150895,0.144928;0.150895,0.347826;0.150895,0.449275;0.150895,0.550725;0.150895,0.753623;0.168798,0.144928;0.168798,0.246377;0.168798,0.347826;0.168798,0.449275;0.168798,0.550725;0.168798,0.652174;0.168798,0.753623;0.186701,0.347826;0.186701,0.449275;0.186701,0.550725;0.186701,0.652174;0.186701,0.753623;0.204604,0.550725;0.222506,0.144928;0.222506,0.753623;0.240409,0.144928;0.240409,0.246377;0.240409,0.449275;0.240409,0.550725;0.240409,0.652174;0.240409,0.753623;0.258312,0.144928;0.258312,0.246377;0.258312,0.347826;0.258312,0.449275;0.258312,0.753623;0.276215,0.144928;0.276215,0.246377;0.276215,0.347826;0.276215,0.449275;0.276215,0.550725;0.294118,0.144928;0.294118,0.246377;0.294118,0.347826;0.294118,0.449275;0.294118,0.550725;0.294118,0.652174;0.294118,0.753623;0.312020,0.144928;0.312020,0.246377;0.312020,0.347826;0.312020,0.449275;0.312020,0.550725;0.329923,0.144928;0.329923,0.246377;0.329923,0.347826;0.329923,0.449275;0.329923,0.753623;0.347826,0.347826;0.347826,0.449275;0.347826,0.652174;0.347826,0.753623;0.365729,0.246377;0.365729,0.347826;0.365729,0.753623;0.383632,0.144928;0.383632,0.449275;0.401535,0.144928;0.401535,0.347826;0.437340,0.652174;0.455243,0.144928;0.526854,0.246377;0.562660,0.550725;0.580563,0.347826;0.598465,0.246377;0.598465,0.347826;0.598465,0.449275;0.598465,0.550725;0.616368,0.144928;0.616368,0.246377;0.616368,0.347826;0.616368,0.449275;0.616368,0.753623;0.634271,0.347826;0.652174,0.246377;0.652174,0.449275;0.670077,0.144928;0.670077,0.449275;0.705882,0.144928;0.705882,0.550725;0.759591,0.550725;0.831202,0.753623;0.884910,0.246377;0.884910,0.347826;0.884910,0.550725;0.902813,0.246377;0.902813,0.347826;0.902813,0.449275;0.956522,0.144928;0.956522,0.347826" calcMode="linear" />
     </path>
   </g>
 </svg>
